@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calabria - Bel Paese</title>
+    <link rel="stylesheet" href="css/reset_CSS.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo"><img src="foto/logo.jpeg" alt="Logo"><span class="logo-text">Bel Paese</span></a>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#citta">Città</a></li>
+            <li><a href="#">Esperienze</a></li>
+            <li><a href="#">Tesori nascosti</a></li>
+            <li><a href="#">Community</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="cta"><a href="#" class="button">Accedi</a></div>
+            <button type="button" class="hambuger" aria-label="Apri menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<section class="hero-regione" style="background-image: url('foto/calabria.jpg');">
+    <div class="hero_content">
+        <a href="index.html#citta" class="back-link">&larr; Torna alle Regioni</a>
+        <p class="intro-text">Scopri la regione</p>
+        <h1 class="big-text">Calabria</h1>
+    </div>
+</section>
+
+<section class="regione-sezione-citta">
+    <div class="regioni-intro" style="padding:0;">
+        <h2 class="regioni-title">Le città più belle<br>della Calabria</h2>
+        <p class="regioni-desc">Acque turchesi della Costa degli Dei, borghi affacciati sullo Stretto e antiche testimonianze della Magna Grecia.</p>
+    </div>
+
+    <div class="griglia-citta-regione">
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Tropea</span>
+                    <span class="upload-hint">Salva come: foto/tropea.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Tropea</h3>
+                <p>Arroccata su una rupe a picco sul mare cristallino, con il Santuario di Santa Maria dell'Isola e vicoli ricchi di scorci panoramici.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Reggio Calabria</span>
+                    <span class="upload-hint">Salva come: foto/reggiocalabria.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Reggio Calabria</h3>
+                <p>Custode dei celebri Bronzi di Riace, vanta uno dei lungomari più belli d'Italia con vista diretta sull'Etna e la Sicilia.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Scilla</span>
+                    <span class="upload-hint">Salva come: foto/scilla.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Scilla</h3>
+                <p>Borgo marinaro leggendario con il Castello Ruffo e il quartiere di Chianalea, dove le case sorgono direttamente sull'acqua.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Cosenza</span>
+                    <span class="upload-hint">Salva come: foto/cosenza.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Cosenza</h3>
+                <p>Nota come l'Atene della Calabria, unisce un centro storico medievale dominato dal Castello Svevo al Museo all'Aperto Bilotti.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<footer class="footer"><div class="grid"><div class="col"><h4 class="normal-text tw">Bel Paese</h4><p class="tw">Alla scoperta delle meraviglie d'Italia</p></div></div></footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/upload-preview.js"></script>
+</body>
+</html>
