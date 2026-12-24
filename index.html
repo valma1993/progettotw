@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Bel Paese</title>
+    <link rel="stylesheet" href="css/reset_CSS.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header" id="home">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <img src="foto/logo.jpeg" alt="Logo Bel Paese">
+            <span class="logo-text">Bel Paese</span>
+        </a>
+
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#citta">Città</a></li>
+            <li><a href="#">Esperienze</a></li>
+            <li><a href="#">Tesori nascosti</a></li>
+            <li><a href="#">Community</a></li>
+        </ul>
+
+        <div class="header-right">
+            <div class="cta">
+                <a href="#" class="button">Accedi</a>
+            </div>
+
+            <button type="button" class="hambuger" aria-label="Apri menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero_content">
+        <p class="intro-text">Città e luoghi da scoprire in Italia</p>
+        <h1 class="big-text">Bel Paese</h1>
+        <a href="#citta" class="button">Esplora le città</a>
+    </div>
+    <video autoplay muted loop playsinline id="video">
+        <source src="foto/video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- Sezione Intro -->
+<section class="poster-section">
+    <div class="poster_content">
+        <h2 class="section-title">Ogni città racconta un'Italia diversa</h2>
+        <p>Dalle grandi città ai luoghi più caratteristici, Bel Paese ti accompagnerà alla scoperta dell'Italia. Sfoglia le città, lasciati ispirare e scegli da dove iniziare il tuo prossimo viaggio.</p>
+        <a href="#citta" class="button">Inizia a esplorare</a>
+    </div>
+</section>
+
+<!-- Pannello scorrimento automatico città -->
+<section class="panel-blue" aria-label="Città in evidenza">
+    <div class="slider-viewport">
+        <div class="slider-track">
+            <article class="slide">
+                <img src="foto/roma.jpg" alt="Roma">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Roma</h3>
+                    <p class="tw">Storia millenaria, piazze monumentali e quartieri iconici.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/venezia.webp" alt="Venezia">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Venezia</h3>
+                    <p class="tw">Canali, calli e architetture sospese sull'acqua.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/torino.webp" alt="Torino">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Torino</h3>
+                    <p class="tw">Portici eleganti, caffè storici e vista sulle Alpi.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/bologna.jpg" alt="Bologna">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Bologna</h3>
+                    <p class="tw">Portici, torri medievali e tradizioni gastronomiche.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/monza.jpg" alt="Monza">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Monza</h3>
+                    <p class="tw">Villa Reale, parco storico e tradizioni lombarde.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/modena.jpg" alt="Modena">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Modena</h3>
+                    <p class="tw">Piazza Grande, motori e tradizioni gastronomiche.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/napoli.jpg" alt="Napoli">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Napoli</h3>
+                    <p class="tw">Golfo spettacolare, arte, vicoli storici e sapori unici.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/ancona.jpeg" alt="Ancona">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Ancona</h3>
+                    <p class="tw">Spiagge, castelli medievali e tradizioni gastronomiche.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/asti.webp" alt="Asti">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Asti</h3>
+                    <p class="tw">Campagne meravigliose, cantine e vigneti medievali e tradizioni enogastronomiche.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/firenze.webp" alt="Firenze">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Firenze</h3>
+                    <p class="tw">Campagne meravigliose, cantine e vigneti medievali e tradizioni enogastronomiche.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/parma.jpg" alt="Parma">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Parma</h3>
+                    <p class="tw">Architetture rinascimentali e tradizioni enogastronomiche d'eccellenza.</p>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="foto/pisa.webp" alt="Pisa">
+                <div class="slide-caption">
+                    <h3 class="slide-title tw">Pisa</h3>
+                    <p class="tw">Piazza dei Miracoli e scorci lungo l'Arno.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <div class="slider-dots" aria-label="Selettore slide">
+        <button type="button" class="dot is-active" aria-label="Slide 1"></button>
+        <button type="button" class="dot" aria-label="Slide 2"></button>
+        <button type="button" class="dot" aria-label="Slide 3"></button>
+        <button type="button" class="dot" aria-label="Slide 4"></button>
+        <button type="button" class="dot" aria-label="Slide 5"></button>
+    </div>
+</section>
+
+<!-- Intestazione orizzontale Regioni d'Italia (titolo a sinistra, testo a destra) -->
+<section class="regioni-header-section" id="citta">
+    <div class="regioni-intro">
+        <h2 class="regioni-title">Regioni<br>d'Italia</h2>
+        <p class="regioni-desc">Ecco le 20 Regioni Italiane: un punto di partenza per programmare la tua prossima avventura tra borghi storici, città d'arte, coste e montagne.</p>
+    </div>
+</section>
+
+<!-- Griglia circolare delle 20 Regioni -->
+<section class="contenitore-regioni">
+    <a href="abruzzo.html" class="cerchio-regione">
+        <img src="foto/abruzzo.webp" alt="Abruzzo">
+        <span class="nome-regione">Abruzzo</span>
+    </a>
+
+    <a href="basilicata.html" class="cerchio-regione">
+        <img src="foto/basilicata.jpeg" alt="Basilicata">
+        <span class="nome-regione">Basilicata</span>
+    </a>
+
+    <a href="campania.html" class="cerchio-regione">
+        <img src="foto/napoli.jpg" alt="Campania">
+        <span class="nome-regione">Campania</span>
+    </a>
+
+    <a href="calabria.html" class="cerchio-regione">
+        <img src="foto/calabria.jpg" alt="Calabria">
+        <span class="nome-regione">Calabria</span>
+    </a>
+
+    <a href="emilia-romagna.html" class="cerchio-regione">
+        <img src="foto/emilia-romagna.jpg" alt="Emilia-Romagna">
+        <span class="nome-regione">Emilia-Romagna</span>
+    </a>
+
+    <a href="friuliveneziagiulia.html" class="cerchio-regione">
+        <img src="foto/friuliveneziagiulia.webp" alt="Friuli Venezia Giulia">
+        <span class="nome-regione">Friuli V. Giulia</span>
+    </a>
+
+    <a href="liguria.html" class="cerchio-regione">
+        <img src="foto/liguria.webp" alt="Liguria">
+        <span class="nome-regione">Liguria</span>
+    </a>
+
+    <a href="marche.html" class="cerchio-regione">
+        <img src="foto/marche.avif" alt="Marche">
+        <span class="nome-regione">Marche</span>
+    </a>
+
+    <a href="molise.html" class="cerchio-regione">
+        <img src="foto/molise.jpg" alt="Molise">
+        <span class="nome-regione">Molise</span>
+    </a>
+
+    <a href="lazio.html" class="cerchio-regione">
+        <img src="foto/roma.jpg" alt="Lazio">
+        <span class="nome-regione">Lazio</span>
+    </a>
+
+    <a href="piemonte.html" class="cerchio-regione">
+        <img src="foto/torino.webp" alt="Piemonte">
+        <span class="nome-regione">Piemonte</span>
+    </a>
+
+    <a href="lombardia.html" class="cerchio-regione">
+        <img src="foto/milano.jpeg" alt="Lombardia">
+        <span class="nome-regione">Lombardia</span>
+    </a>
+
+    <a href="puglia.html" class="cerchio-regione">
+        <img src="foto/puglia.jpg" alt="Puglia">
+        <span class="nome-regione">Puglia</span>
+    </a>
+
+    <a href="sardegna.html" class="cerchio-regione">
+        <img src="foto/sardegna.webp" alt="Sardegna">
+        <span class="nome-regione">Sardegna</span>
+    </a>
+
+    <a href="sicilia.html" class="cerchio-regione">
+        <img src="foto/sicilia.png" alt="Sicilia">
+        <span class="nome-regione">Sicilia</span>
+    </a>
+
+    <a href="toscana.html" class="cerchio-regione">
+        <img src="foto/toscana.jpg" alt="Toscana">
+        <span class="nome-regione">Toscana</span>
+    </a>
+
+    <a href="trentino alto adige.html" class="cerchio-regione">
+        <img src="foto/trentino alto adige.jpg" alt="Trentino Alto Adige">
+        <span class="nome-regione">Trentino</span>
+    </a>
+
+    <a href="umbria.html" class="cerchio-regione">
+        <img src="foto/umbria.jpg" alt="Umbria">
+        <span class="nome-regione">Umbria</span>
+    </a>
+
+    <a href="valle d'aosta.html" class="cerchio-regione">
+        <img src="foto/valle d'aosta.jpg" alt="Valle D'Aosta">
+        <span class="nome-regione">Valle D'Aosta</span>
+    </a>
+
+    <a href="veneto.html" class="cerchio-regione">
+        <img src="foto/veneto.jpg" alt="Veneto">
+        <span class="nome-regione">Veneto</span>
+    </a>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="grid">
+        <div class="col">
+            <h4 class="normal-text tw">Lorem ipsum</h4>
+            <p class="tw">Lorem ipsum dolor sit amet</p>
+        </div>
+
+        <div class="col">
+            <h4 class="normal-text tw">Lorem ipsum</h4>
+            <p class="tw">Lorem ipsum dolor sit amet</p>
+        </div>
+
+        <div class="col">
+            <h4 class="normal-text tw">Lorem ipsum</h4>
+            <p class="tw">Lorem ipsum dolor sit amet</p>
+        </div>
+
+        <div class="col">
+            <h4 class="normal-text tw">Lorem ipsum</h4>
+            <p class="tw">Lorem ipsum dolor sit amet</p>
+        </div>
+    </div>
+</footer>
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script>
+$(document).ready(function () {
+    // 1. Apertura/chiusura menu hamburger
+    $(".hambuger").on("click", function () {
+        var isOpen = $(".menu").toggleClass("menu--open").hasClass("menu--open");
+        $(this).attr("aria-expanded", isOpen);
+    });
+
+    // 2. Scorrimento automatico pannello città in jQuery
+    var $panel = $(".panel-blue");
+    var $track = $panel.find(".slider-track");
+    var $slides = $panel.find(".slide");
+    var $dots = $panel.find(".dot");
+    var totalSlides = $slides.length;
+    var currentIndex = 0;
+    var intervalMs = 3500;
+    var autoSlideTimer = null;
+
+    function goToSlide(index) {
+        if (totalSlides === 0) return;
+        currentIndex = (index + totalSlides) % totalSlides;
+        $track.css("transform", "translateX(-" + (currentIndex * 100) + "%)");
+        $dots.removeClass("is-active").eq(currentIndex).addClass("is-active");
+    }
+
+    function startAutoplay() {
+        stopAutoplay();
+        if (totalSlides > 1) {
+            autoSlideTimer = setInterval(function () {
+                goToSlide(currentIndex + 1);
+            }, intervalMs);
+        }
+    }
+
+    function stopAutoplay() {
+        if (autoSlideTimer) {
+            clearInterval(autoSlideTimer);
+            autoSlideTimer = null;
+        }
+    }
+
+    $dots.on("click", function () {
+        goToSlide($(this).index());
+        startAutoplay();
+    });
+
+    $panel.on("mouseenter", stopAutoplay).on("mouseleave", startAutoplay);
+
+    goToSlide(0);
+    startAutoplay();
+
+    // 3. ScrollReveal (eseguito solo se la libreria è caricata)
+    if (typeof ScrollReveal !== "undefined") {
+        ScrollReveal().reveal(".reveal", {
+            distance: "100px",
+            duration: 1500,
+            easing: "cubic-bezier(.215, .61, .335, 1)",
+            interval: 600
+        });
+        ScrollReveal().reveal(".zoom", {
+            duration: 1500,
+            easing: "cubic-bezier(.215, .61, .335, 1)",
+            interval: 200,
+            scale: 0.65
+        });
+    }
+});
+</script>
+
+</body>
+</html>
