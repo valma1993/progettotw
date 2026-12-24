@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toscana - Bel Paese</title>
+    <link rel="stylesheet" href="css/reset_CSS.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo"><img src="foto/logo.jpeg" alt="Logo"><span class="logo-text">Bel Paese</span></a>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#citta">Città</a></li>
+            <li><a href="#">Esperienze</a></li>
+            <li><a href="#">Tesori nascosti</a></li>
+            <li><a href="#">Community</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="cta"><a href="#" class="button">Accedi</a></div>
+            <button type="button" class="hambuger" aria-label="Apri menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<section class="hero-regione" style="background-image: url('foto/toscana.jpg');">
+    <div class="hero_content">
+        <a href="index.html#citta" class="back-link">&larr; Torna alle Regioni</a>
+        <p class="intro-text">Scopri la regione</p>
+        <h1 class="big-text">Toscana</h1>
+    </div>
+</section>
+
+<section class="regione-sezione-citta">
+    <div class="regioni-intro" style="padding:0;">
+        <h2 class="regioni-title">Le città più belle<br>della Toscana</h2>
+        <p class="regioni-desc">Culla del Rinascimento mondiale, torri medievali, piazze a conchiglia e dolci colline disegnate dai cipressi.</p>
+    </div>
+
+    <div class="griglia-citta-regione">
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <img src="foto/firenze.webp" alt="Firenze">
+            </div>
+            <div class="card-citta-body">
+                <h3>Firenze</h3>
+                <p>La Cupola del Brunelleschi, Ponte Vecchio, la Galleria degli Uffizi e Piazza della Signoria nel cuore dell'arte italiana.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <img src="foto/pisa.jpg" alt="Pisa">
+            </div>
+            <div class="card-citta-body">
+                <h3>Pisa</h3>
+                <p>Piazza dei Miracoli con la celebre Torre Pendente, il Duomo, il Battistero e i suggestivi Lungarni.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Siena</span>
+                    <span class="upload-hint">Salva come: foto/siena.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Siena</h3>
+                <p>Celebre per Piazza del Campo, il Palio storico, la Torre del Mangia e il maestoso Duomo in marmo bianco e verde.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Lucca</span>
+                    <span class="upload-hint">Salva come: foto/lucca.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Lucca</h3>
+                <p>La città dalle cento chiese racchiusa dalle intatte mura rinascimentali alberate e dalla scenografica Piazza dell'Anfiteatro.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<footer class="footer"><div class="grid"><div class="col"><h4 class="normal-text tw">Bel Paese</h4><p class="tw">Alla scoperta delle meraviglie d'Italia</p></div></div></footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/upload-preview.js"></script>
+</body>
+</html>

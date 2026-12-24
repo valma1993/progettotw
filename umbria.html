@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umbria - Bel Paese</title>
+    <link rel="stylesheet" href="css/reset_CSS.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo"><img src="foto/logo.jpeg" alt="Logo"><span class="logo-text">Bel Paese</span></a>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#citta">Città</a></li>
+            <li><a href="#">Esperienze</a></li>
+            <li><a href="#">Tesori nascosti</a></li>
+            <li><a href="#">Community</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="cta"><a href="#" class="button">Accedi</a></div>
+            <button type="button" class="hambuger" aria-label="Apri menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<section class="hero-regione" style="background-image: url('foto/umbria.jpg');">
+    <div class="hero_content">
+        <a href="index.html#citta" class="back-link">&larr; Torna alle Regioni</a>
+        <p class="intro-text">Scopri la regione</p>
+        <h1 class="big-text">Umbria</h1>
+    </div>
+</section>
+
+<section class="regione-sezione-citta">
+    <div class="regioni-intro" style="padding:0;">
+        <h2 class="regioni-title">Le città più belle<br>dell'Umbria</h2>
+        <p class="regioni-desc">Il cuore verde d'Italia, custode di tesori spirituali, capolavori di Giotto, borghi in pietra rosa e rupi tufacee.</p>
+    </div>
+
+    <div class="griglia-citta-regione">
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Assisi</span>
+                    <span class="upload-hint">Salva come: foto/assisi.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Assisi</h3>
+                <p>Patrimonio UNESCO celebre per la Basilica di San Francesco con gli affreschi di Giotto e le sue stradine in pietra del Subasio.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Perugia</span>
+                    <span class="upload-hint">Salva come: foto/perugia.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Perugia</h3>
+                <p>Capoluogo vivace e ricco d'arte con Corso Vannucci, la Fontana Maggiore, Palazzo dei Priori e la Rocca Paolina.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Orvieto</span>
+                    <span class="upload-hint">Salva come: foto/orvieto.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Orvieto</h3>
+                <p>Sorge su una spettacolare rupe di tufo, celebre per il suo Duomo gotico policromo e il celebre Pozzo di San Patrizio.</p>
+            </div>
+        </article>
+
+        <article class="card-citta-dettaglio">
+            <div class="card-citta-media">
+                <label class="upload-placeholder">
+                    <span class="upload-icon">+</span>
+                    <span class="upload-label">Carica foto di Gubbio</span>
+                    <span class="upload-hint">Salva come: foto/gubbio.jpg</span>
+                    <input type="file" accept="image/*" class="upload-input-hidden">
+                </label>
+            </div>
+            <div class="card-citta-body">
+                <h3>Gubbio</h3>
+                <p>Una delle città medievali più antiche d'Umbria, dominata dal Palazzo dei Consoli e dalla scenografica Piazza Grande pensile.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<footer class="footer"><div class="grid"><div class="col"><h4 class="normal-text tw">Bel Paese</h4><p class="tw">Alla scoperta delle meraviglie d'Italia</p></div></div></footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/upload-preview.js"></script>
+</body>
+</html>
