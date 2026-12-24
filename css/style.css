@@ -1,0 +1,809 @@
+/* !Base e Tipografia */
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding-top: 90px;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, p {
+  margin: 0;
+}
+
+p {
+  line-height: 1.65;
+  color: #666666;
+  font-weight: 300;
+}
+
+.big-text {
+  font-size: 70px;
+  font-weight: 900;
+}
+
+.med-text {
+  font-size: 40px;
+}
+
+.normal-text {
+  font-size: 20px;
+}
+
+.small-text {
+  font-size: 14px;
+}
+
+.intro-text {
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.button {
+  padding: 12px 24px;
+  background-color: rgba(0, 146, 70, 0.86);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-block;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #d65c6e;
+  transform: translateY(-1px);
+}
+
+/* !Header */
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(0, 146, 70, 0.32), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(206, 43, 55, 0.32), transparent 55%),
+    linear-gradient(
+      120deg,
+      rgba(0, 146, 70, 0.86) 0%,
+      rgba(248, 250, 249, 0.92) 50%,
+      rgba(206, 43, 55, 0.86) 100%
+    );
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(20, 3, 60, 0.08);
+  z-index: 1000;
+}
+
+.header-inner {
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 14px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.logo img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.logo-text {
+  font-family: "Italianno", cursive;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1;
+  color: #14033c;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  transition: all 0.35s cubic-bezier(.215, .61, .355, 1);
+}
+
+.menu li {
+  display: inline-block;
+}
+
+.menu li a {
+  color: #14033c;
+  padding: 10px 15px;
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.menu li a:hover {
+  color: #006b34;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.hambuger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hambuger span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #14033c;
+  border-radius: 2px;
+}
+
+/* !Hero - Scritta corsiva "Bel Paese" */
+.hero {
+  position: relative;
+  height: 620px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(15, 12, 24, 0.62) 0%, rgba(15, 12, 24, 0.22) 65%, rgba(15, 12, 24, 0.12) 100%),
+              url('../foto/torino.webp') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(90deg, rgba(10, 10, 20, 0.55) 0%, rgba(10, 10, 20, 0.15) 100%);
+  z-index: 1;
+}
+
+.hero_content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+  z-index: 2;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero_content .intro-text {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.hero_content h1.big-text {
+  font-family: "Italianno", cursive;
+  font-size: 122px;
+  font-weight: 400;
+  line-height: 0.95;
+  color: #ffffff;
+  margin: 0 0 26px 0;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* !Sezione Intro */
+.poster-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 75px 0;
+}
+
+.poster_content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+.poster_content .section-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #111111;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.poster_content p {
+  max-width: 680px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666666;
+  margin-bottom: 28px;
+}
+
+/* !Scorrimento automatico pannello città */
+.panel-blue {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #14033c;
+}
+
+.slider-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 100%;
+  height: 460px;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-caption {
+  position: absolute;
+  left: 50%;
+  bottom: 48px;
+  transform: translateX(-50%);
+  width: calc(100% - 60px);
+  max-width: 960px;
+  padding: 22px 28px;
+  background: rgba(18, 18, 24, 0.65);
+  backdrop-filter: blur(4px);
+  border-radius: 8px;
+}
+
+.slide-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.slide-caption p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  z-index: 5;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.45);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.dot.is-active {
+  background: #ffffff;
+  transform: scale(1.25);
+}
+
+/* !Intestazione Orizzontale "Regioni d'Italia" (come in foto) */
+.regioni-header-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 80px 0 36px;
+}
+
+.regioni-intro {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.regioni-title {
+  flex: 0 0 42%;
+  font-family: "Roboto", sans-serif;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #111111;
+  letter-spacing: -0.5px;
+}
+
+.regioni-desc {
+  flex: 1;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666666;
+  font-weight: 300;
+}
+
+/* !Contenitore pallini regioni in orizzontale */
+.contenitore-regioni {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 30px 80px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(0, 146, 70, 0.14), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(206, 43, 55, 0.14), transparent 55%),
+    linear-gradient(
+      120deg,
+      rgba(0, 146, 70, 0.12) 0%,
+      rgba(255, 255, 255, 0.95) 50%,
+      rgba(206, 43, 55, 0.12) 100%
+    );
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.cerchio-regione {
+  position: relative;
+  width: 152px;
+  height: 152px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #90caf6;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cerchio-regione:hover {
+  transform: scale(1.07);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cerchio-regione img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.cerchio-regione::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.22);
+  z-index: 1;
+}
+
+.nome-regione {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 10px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+/* !Grid & Footer */
+.grid {
+  display: flex;
+  max-width: 1200px;
+  padding: 0 50px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.grid .col {
+  width: 100%;
+}
+
+.footer {
+  background: rgb(151, 151, 172);
+  padding: 110px 0;
+}
+
+.footer h4 {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.footer p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* !Helpers */
+.mt-1 { margin-top: 50px; }
+.mt-2 { margin-top: 100px; }
+.mt-3 { margin-top: 150px; }
+.tw { color: #ffffff; }
+
+/* !Responsive */
+@media (max-width: 900px) {
+  body {
+    padding-top: 80px;
+  }
+
+  .header-inner {
+    padding: 10px 20px;
+  }
+
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .logo-text {
+    font-size: 32px;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(0, 146, 70, 0.25), transparent 55%),
+      radial-gradient(circle at 85% 80%, rgba(206, 43, 55, 0.25), transparent 55%),
+      linear-gradient(
+        120deg,
+        rgba(0, 146, 70, 0.92) 0%,
+        rgba(252, 253, 252, 0.97) 50%,
+        rgba(206, 43, 55, 0.92) 100%
+      );
+    padding: 16px 24px;
+    border-top: 1px solid rgba(20, 3, 60, 0.12);
+    z-index: 999;
+  }
+
+  .menu.menu--open {
+    display: flex;
+  }
+
+  .menu li {
+    width: 100%;
+  }
+
+  .menu li a {
+    padding: 12px 0;
+  }
+
+  .cta .button {
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+
+  .hambuger {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 500px;
+  }
+
+  .hero_content {
+    padding: 0 24px;
+  }
+
+  .hero_content .intro-text {
+    font-size: 13px;
+  }
+
+  .hero_content h1.big-text {
+    font-size: 78px;
+  }
+
+  .poster-section {
+    padding: 50px 0;
+  }
+
+  .poster_content {
+    padding: 0 24px;
+  }
+
+  .poster_content .section-title {
+    font-size: 32px;
+  }
+
+  .slide {
+    height: 360px;
+  }
+
+  .slide-title {
+    font-size: 30px;
+  }
+
+  .regioni-header-section {
+    padding: 50px 0 24px;
+  }
+
+  .regioni-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 0 24px;
+  }
+
+  .regioni-title {
+    font-size: 32px;
+  }
+
+  .cerchio-regione {
+    width: 132px;
+    height: 132px;
+  }
+
+  .grid {
+    flex-wrap: wrap;
+    padding: 0 24px;
+  }
+}
+
+/* !Pagine Regioni e Card Città */
+.hero-regione {
+  position: relative;
+  height: 440px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hero-regione::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 12, 24, 0.72) 0%, rgba(15, 12, 24, 0.32) 100%);
+  z-index: 1;
+}
+
+.hero-regione .hero_content {
+  z-index: 2;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #e67384;
+}
+
+.regione-sezione-citta {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 50px 90px;
+}
+
+.griglia-citta-regione {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card-citta-dettaglio {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-citta-dettaglio:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.13);
+}
+
+.card-citta-media {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  background-color: #f4f6f8;
+  overflow: hidden;
+}
+
+.card-citta-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Segnaposto per caricare foto in seguito */
+.upload-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 2px dashed #cbd5e1;
+  background: linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.upload-placeholder:hover {
+  border-color: #e67384;
+  background: #fff5f7;
+}
+
+.upload-placeholder .upload-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.upload-placeholder .upload-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #14033c;
+  margin-bottom: 4px;
+}
+
+.upload-placeholder .upload-hint {
+  font-size: 12px;
+  color: #64748b;
+  font-family: monospace;
+}
+
+.upload-input-hidden {
+  display: none;
+}
+
+.card-citta-body {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-citta-body h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+.card-citta-body p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+.badge-foto-mancante {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e67384;
+}
+
+@media (max-width: 768px) {
+  .hero-regione {
+    height: 360px;
+  }
+
+  .regione-sezione-citta {
+    padding: 50px 24px 60px;
+  }
+}
